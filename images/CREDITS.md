@@ -1,0 +1,42 @@
+# Photo sources
+
+Unsplash (Unsplash License); juice.jpg is CC0.
+
+- dishes/biryani.jpg: https://images.unsplash.com/photo-1589302168068-964664d93dc0
+- dishes/brownie.jpg: https://images.unsplash.com/photo-1636743715220-d8f8dd900b87
+- dishes/burger.jpg: https://images.unsplash.com/photo-1568901346375-23c9450c58cd
+- dishes/butterchicken.jpg: https://images.unsplash.com/photo-1772730064970-a7b2735c93b9
+- dishes/cake.jpg: https://images.unsplash.com/photo-1768260732302-12822bd6427b
+- dishes/coffee.jpg: https://images.unsplash.com/photo-1761783768352-e7f42bfa9988
+- dishes/dosa.jpg: https://images.unsplash.com/photo-1668236543090-82eba5ee5976
+- dishes/friedrice.jpg: https://images.unsplash.com/photo-1603133872878-684f208fb84b
+- dishes/fries.jpg: https://images.unsplash.com/photo-1768215610440-fcb9631c7ee2
+- dishes/gulabjamun.jpg: https://images.unsplash.com/photo-1593701461250-d7b22dfd3a77
+- dishes/icecream.jpg: https://images.unsplash.com/photo-1560008581-09826d1de69e
+- dishes/idli.jpg: https://images.unsplash.com/photo-1589301760014-d929f3979dbc
+- dishes/kebab.jpg: https://images.unsplash.com/photo-1625944227313-4f7f68e6b3fa
+- dishes/lassi.jpg: https://images.unsplash.com/photo-1774428755046-f1a9b662ecb8
+- dishes/mojito.jpg: https://images.unsplash.com/photo-1653542772393-71ffa417b1c4
+- dishes/momos.jpg: https://images.unsplash.com/photo-1694923450868-b432a8ee52aa
+- dishes/naan.jpg: https://images.unsplash.com/photo-1697155406014-04dc649b0953
+- dishes/noodles.jpg: https://images.unsplash.com/photo-1612929633738-8fe44f7ec841
+- dishes/paneer.jpg: https://images.unsplash.com/photo-1631452180519-c014fe946bc7
+- dishes/pasta.jpg: https://images.unsplash.com/photo-1598866594230-a7c12756260f
+- dishes/pizza.jpg: https://images.unsplash.com/photo-1759283391598-83b0ceb0faef
+- dishes/salad.jpg: https://images.unsplash.com/photo-1512621776951-a57141f2eefd
+- dishes/samosa.jpg: https://images.unsplash.com/photo-1601050690597-df0568f70950
+- dishes/shake.jpg: https://images.unsplash.com/photo-1579954115545-a95591f28bfc
+- dishes/sushi.jpg: https://images.unsplash.com/photo-1611143669185-af224c5e3252
+- dishes/tacos.jpg: https://images.unsplash.com/photo-1599974579688-8dbdd335c77f
+- dishes/thali.jpg: https://images.unsplash.com/photo-1589778655375-3e622a9fc91c
+- dishes/tikka.jpg: https://images.unsplash.com/photo-1727280376746-b89107a5b0df
+- dishes/waffle.jpg: https://images.unsplash.com/photo-1568051243851-f9b136146e97
+- place/catering.jpg: https://images.unsplash.com/photo-1576842546422-60562b9242ae
+- place/cooking.jpg: https://images.unsplash.com/photo-1769955817432-641929f613f0
+- place/hero.jpg: https://images.unsplash.com/photo-1667388969250-1c7220bf3f37
+- place/inside.jpg: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4
+- place/kitchen.jpg: https://images.unsplash.com/photo-1775497950071-965cf9e20b2f
+- place/restaurant.jpg: https://images.unsplash.com/photo-1776763255189-3c8237aec808
+- place/spices.jpg: https://images.unsplash.com/photo-1784501025488-001592b6ee31
+- place/tomatoes.jpg: https://images.unsplash.com/photo-1597362925123-77861d3fbac7
+- dishes/juice.jpg: https://www.flickr.com/photos/157635012@N07/28164605967

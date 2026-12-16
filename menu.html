@@ -4,26 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Menu | Spice Route</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <nav>
-    <a href="index.html">🍲 Spice Route</a>
-    <div><a href="menu.html">Menu</a><a href="contact.html">Book a table</a><a href="cart.html">Cart (<span id="count">0</span>)</a></div>
-  </nav>
-  <main>
-    <h2>Our menu</h2>
-    <div class="filters">
-      <button class="on" onclick="filter(&#39;All&#39;, this)">All</button>
-      <button onclick="filter(&#39;Starters&#39;, this)">Starters</button>
-      <button onclick="filter(&#39;Mains&#39;, this)">Mains</button>
-      <button onclick="filter(&#39;Desserts&#39;, this)">Desserts</button>
-      <button onclick="filter(&#39;Drinks&#39;, this)">Drinks</button>
-    </div>
-    <div class="grid" id="dishes"></div>
-  </main>
-  <footer>Spice Route · Demo restaurant website · Photos from Unsplash</footer>
-  <script src="app.js"></script>
-  <script>showDishes(DISHES);</script>
+<body data-page="menu">
+  <div id="app"></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
