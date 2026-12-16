@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a table | Spice Route</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">🍲 Spice Route</a>
+    <div><a href="menu.html">Menu</a><a href="contact.html">Book a table</a><a href="cart.html">Cart (<span id="count">0</span>)</a></div>
+  </nav>
+  <main class="split">
+    <img src="images/inside.jpg" alt="Inside the restaurant">
+    <section>
+      <h2>Book a table</h2>
+      <form onsubmit="send(event)">
+        <input placeholder="Your name" aria-label="Your name" required>
+        <input type="tel" placeholder="Phone" aria-label="Phone" required>
+        <input type="datetime-local" aria-label="Date and time" required>
+        <textarea rows="3" placeholder="Anything we should know?" aria-label="Notes"></textarea>
+        <button class="btn">Request table</button>
+        <p id="thanks" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>Spice Route · Demo restaurant website · Photos from Unsplash</footer>
+  <script src="app.js"></script>
+  <script></script>
+</body>
+</html>
